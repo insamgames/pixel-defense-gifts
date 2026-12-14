@@ -1,5 +1,5 @@
 {
   "gifts":[
-    
+    { "id": "TEST-01", "to": "629K-CG3B", "msg": "특별 보상", "details": "감사한 마음을 담아드려요", "hero": "archer3" }
   ]
 }
