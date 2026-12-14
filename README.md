@@ -33,6 +33,7 @@ https://insamgames.github.io/pixel-defense-gifts/gifts.json
 | `gold` | 골드 | `"gold": 60` |
 | `noads` | 광고 제거 | `"noads": true` |
 | `vip` | 프리미엄 패스 (×3 배속 + 매일 보석 받기) | `"vip": true` |
+| `hero` | 영웅 | `"hero": "mage2"` | `"hero": ["mage2"]` | 각 영웅 0~4 knight, archer, mage, gunner
 
 - `vip`만으로는 즉시 보석 3,300개가 들어가지 않아요. 구매와 똑같이 주려면 `"gems": 3300`을 같이 넣어요.
 - 이미 광고 제거·회원권을 가진 유저에게는 그 부분만 건너뛰고 나머지를 지급해요.
