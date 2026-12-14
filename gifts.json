@@ -1,5 +1,5 @@
 {
   "gifts":[
-    { "id": "TEST-01", "to": "ALL", "msg": "특별 보상", "hero": "archer3", "until": "2026-12-15" }
+    { "id": "TEST-02", "to": "ALL", "msg": "특별 보상", "hero": "archer3", "until": "2026-12-15" }
   ]
 }
