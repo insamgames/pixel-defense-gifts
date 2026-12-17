@@ -1,5 +1,5 @@
 {
   "gifts":[
-    { "id": "TEST-02", "to": "ALL", "msg": "특별 보상", "hero": "archer3", "until": "2026-12-15" }
+    { "id": "MOMO-01", "to": "EK7H-L2DM", "msg": "광고제거", "noads": true }
   ]
 }
