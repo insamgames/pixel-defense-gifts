@@ -2,5 +2,7 @@
   "gifts":[
     { "id": "MOMO-01", "to": "YB5K-AQVB", "msg": "광고제거", "noads": true }
     , { "id": "INSAM-01", "to": "GR3U-H4YU", "msg": "광고제거", "noads": true }
+    , { "id": "MOMO-02", "to": "YB5K-AQVB", "msg": "프리미엄패스", "details":"플레이해주셔서 감사합니다.", "vip": true }
+    , { "id": "INSAM-02", "to": "GR3U-H4YU", "msg": "프리미엄패스", "details":"플레이해주셔서 감사합니다.", "vip": true }
   ]
 }
